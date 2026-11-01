@@ -231,8 +231,8 @@
       "chunk_count": 4
     },
     "kimetsu-no-yaiba": {
-      "hash": "c985dd10266a4f558a3f9ff00cf335c2",
-      "last_processed": "2026-10-14T01:04:37.899Z",
+      "hash": "a975e6f6b9a1fe3f7cb3b4564fd1d607",
+      "last_processed": "2026-11-01T22:39:11.205Z",
       "chunk_count": 1
     },
     "new-years-card": {
@@ -396,8 +396,8 @@
       "chunk_count": 1
     },
     "salmon-run": {
-      "hash": "23738247fefa0372b0489e4848ac8884",
-      "last_processed": "2026-10-14T01:03:45.978Z",
+      "hash": "d292d4b1c0c03714104d5b5e29ea9ec4",
+      "last_processed": "2026-11-01T22:39:12.928Z",
       "chunk_count": 1
     },
     "textlint-introduction": {
@@ -871,8 +871,8 @@
       "chunk_count": 4
     },
     "takanaka": {
-      "hash": "cb3daa59c3d3e45734b67c2f773457b2",
-      "last_processed": "2026-10-14T01:08:43.686Z",
+      "hash": "e5f838292ebcc14862972cbe57d5e6ce",
+      "last_processed": "2026-11-01T22:39:14.609Z",
       "chunk_count": 1
     },
     "typepad-shutdown-end-of-blog-era": {
@@ -1156,9 +1156,9 @@
       "chunk_count": 5
     },
     "claude-code-entry": {
-      "hash": "1f17871cf3ea1af4509ff532e82728e3",
-      "last_processed": "2026-10-14T01:10:41.307Z",
-      "chunk_count": 2
+      "hash": "5870811da68655793ea235a253688891",
+      "last_processed": "2026-11-01T22:39:16.724Z",
+      "chunk_count": 8
     },
     "claude-code-jrnl-context-handoff": {
       "hash": "204a01cfae5b231c5b10bc8ee3d02a09",
@@ -2059,6 +2059,86 @@
       "hash": "6278589d8234dd3d8398240f6d68b91f",
       "last_processed": "2026-10-14T01:10:34.781Z",
       "chunk_count": 8
+    },
+    "after-php2shell-leaving-cms": {
+      "hash": "3da125daec2e102774dd8077152d723f",
+      "last_processed": "2026-11-01T22:39:17.971Z",
+      "chunk_count": 5
+    },
+    "04-emacs-init-dev": {
+      "hash": "327e63c6c7a5e4428950ba2d7da38da5",
+      "last_processed": "2026-11-01T22:39:19.709Z",
+      "chunk_count": 9
+    },
+    "05-emacs-init-reading": {
+      "hash": "75d30ec94685d2737b8163a61f6fc711",
+      "last_processed": "2026-11-01T22:39:21.708Z",
+      "chunk_count": 9
+    },
+    "06-emacs-init-ui": {
+      "hash": "fdfe21f6dff72fc8b480d5d2a1c5f577",
+      "last_processed": "2026-11-01T22:39:23.726Z",
+      "chunk_count": 7
+    },
+    "07-emacs-init-howm": {
+      "hash": "b059fd554a49028e223c92d0c731a6bc",
+      "last_processed": "2026-11-01T22:39:25.028Z",
+      "chunk_count": 5
+    },
+    "fortran-70th-aniversary": {
+      "hash": "86a2a3b3bcb63ef117762290cfe5ab46",
+      "last_processed": "2026-11-01T22:39:26.071Z",
+      "chunk_count": 3
+    },
+    "gmo": {
+      "hash": "efd26d1c00ce99c0974c577b4eff5281",
+      "last_processed": "2026-11-01T22:39:27.466Z",
+      "chunk_count": 6
+    },
+    "hackles": {
+      "hash": "e0a18f5ee37f88143b3336f24858097e",
+      "last_processed": "2026-11-01T22:39:28.410Z",
+      "chunk_count": 1
+    },
+    "just-chuckle": {
+      "hash": "b9709a830c0fd14235824cae8b21c40b",
+      "last_processed": "2026-11-01T22:39:29.310Z",
+      "chunk_count": 1
+    },
+    "php2shell-critical-rce": {
+      "hash": "dbb4c594690d920459d098b071bc0cae",
+      "last_processed": "2026-11-01T22:39:31.139Z",
+      "chunk_count": 8
+    },
+    "police-remote-smartphone-analysis": {
+      "hash": "9a242f870c18c81980c128a47bef808c",
+      "last_processed": "2026-11-01T22:39:32.626Z",
+      "chunk_count": 8
+    },
+    "rainbow-goblins": {
+      "hash": "1dfdb10845bdc5b46bd462b44373b3b1",
+      "last_processed": "2026-11-01T22:39:33.863Z",
+      "chunk_count": 3
+    },
+    "rising-arch": {
+      "hash": "40d1ae27582b15885e1c6907848cc4f5",
+      "last_processed": "2026-11-01T22:39:34.822Z",
+      "chunk_count": 4
+    },
+    "timescar-data-breach-reply": {
+      "hash": "616aab1c67625193bfdac834402bc1fe",
+      "last_processed": "2026-11-01T22:39:35.778Z",
+      "chunk_count": 3
+    },
+    "vivant-23": {
+      "hash": "8859cd500b6806e1ef0e8360fdd9822b",
+      "last_processed": "2026-11-01T22:39:36.974Z",
+      "chunk_count": 6
+    },
+    "emacs-init-el": {
+      "hash": "197ea079579997fe5b39b31d493a12ef",
+      "last_processed": "2026-11-01T22:39:38.206Z",
+      "chunk_count": 2
     }
   }
 }
