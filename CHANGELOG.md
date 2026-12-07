@@ -1,5 +1,20 @@
 # Changelog
 
+## Unreleased
+
+### Changed
+
+- 回答生成モデルを Llama 3.3 70B（`@cf/meta/llama-3.3-70b-instruct-fp8-fast`）から Gemma 4 26B（`@cf/google/gemma-4-26b-a4b-it`）に変更
+  - 考える段階は `enable_thinking: false` で無効化
+- システムプロンプトの末尾（参考情報の後ろ）で、日本語のみ・200〜300文字・問いかけ禁止を再度示すようにした
+- 回答に中国語の語句・末尾の問いかけ・空の回答があれば 1 回だけ生成し直し、末尾の問いかけ文は取り除くようにした
+- Wrangler を 4.75.0 から 4.171.0 に更新
+- `@cloudflare/workers-types` を v4 から v5（5.20261203.1）に更新（Wrangler 4.171.0 の peer dependency）
+
+### Fixed
+
+- `@cloudflare/workers-types` v5 で BGE-M3 の出力型が union になったため、`rag.ts` で `data` の有無を確認するよう修正
+
 ## v0.5.1 (2026-03-20)
 
 ### Fixed

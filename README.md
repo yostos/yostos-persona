@@ -14,7 +14,7 @@
 
 ```
 [ブラウザ] → [Cloudflare Workers] → [Workers AI: BGE-M3 Embedding] → [Vectorize]
-                                   → [Workers AI: Llama 3.3 70B]    → [レスポンス]
+                                   → [Workers AI: Gemma 4 26B]      → [レスポンス]
 ```
 
 1. ユーザーが質問を入力
@@ -97,6 +97,7 @@ npm install
   - 参考情報を踏まえて回答すること
   - 引用元を明示すること
   - 回答のみを返すこと（JSON やメタ情報は含めない）
+  - 読み手への質問・問いかけはしない（一問一答で会話を継続できないため）
   ```
 
 - セクション見出しや項目構成は LLM に対するヒントとして機能する。順序や粒度は運用しながら調整する
@@ -137,7 +138,7 @@ npm run deploy       # Cloudflare Workers にデプロイ
 |----------|------|
 | Workers | API エンドポイント、リクエスト処理 |
 | Workers AI (BGE-M3) | Embedding（1024 次元） |
-| Workers AI (Llama 3.3 70B) | ペルソナ付き回答生成 |
+| Workers AI (Gemma 4 26B) | ペルソナ付き回答生成 |
 | Vectorize | 記事チャンクのベクトル DB |
 | KV | IP ベースレート制限 |
 

@@ -1,6 +1,12 @@
 import type { Env, AskRequest, AskResponse, ErrorResponse } from "./types";
 import { retrieveChunks } from "./rag";
-import { buildSystemPrompt, extractSources } from "./prompt";
+import {
+  buildSystemPrompt,
+  containsChinese,
+  endsWithQuestion,
+  extractSources,
+  stripTrailingQuestions,
+} from "./prompt";
 
 const RATE_LIMIT_MAX = 10; // 最大リクエスト数
 const RATE_LIMIT_WINDOW = 60; // ウィンドウ（秒）
@@ -14,6 +20,43 @@ async function checkRateLimit(ip: string, kv: KVNamespace): Promise<boolean> {
   }
   await kv.put(key, String(count + 1), { expirationTtl: RATE_LIMIT_WINDOW });
   return true;
+}
+
+const LLM_MODEL = "@cf/google/gemma-4-26b-a4b-it";
+
+async function generate(env: Env, systemPrompt: string, question: string): Promise<string> {
+  const result = await env.AI.run(LLM_MODEL, {
+    messages: [
+      { role: "system", content: systemPrompt },
+      { role: "user", content: question },
+    ],
+    max_tokens: 512,
+    // 考える段階を有効にすると、思考だけで max_tokens を使い切って本文が空になることがある
+    chat_template_kwargs: { enable_thinking: false },
+  });
+  const content = (result as { choices?: { message?: { content?: string | null } }[] })
+    .choices?.[0]?.message?.content;
+  return (content || "").trim();
+}
+
+function hasViolation(answer: string): boolean {
+  return !answer || containsChinese(answer) || endsWithQuestion(answer);
+}
+
+async function generateAnswer(env: Env, systemPrompt: string, question: string): Promise<string> {
+  let answer = await generate(env, systemPrompt, question);
+  if (hasViolation(answer)) {
+    // 中国語の混入・問いかけ・空の回答は 1 回だけ生成し直す
+    const retry = await generate(env, systemPrompt, question);
+    if (retry && (!hasViolation(retry) || !answer)) {
+      answer = retry;
+    }
+  }
+  if (containsChinese(answer)) {
+    console.warn("Answer still contains Chinese after retry");
+  }
+  // 一問一答で会話を継続できないため、末尾の問いかけは必ず取り除く
+  return stripTrailingQuestions(answer);
 }
 
 const ALLOWED_ORIGINS = [
@@ -101,15 +144,7 @@ async function handleAsk(request: Request, env: Env, origin: string | null): Pro
     // Build prompt and call LLM
     const systemPrompt = buildSystemPrompt(env.SYSTEM_PROMPT, contexts);
 
-    const llmResult = await env.AI.run("@cf/meta/llama-3.3-70b-instruct-fp8-fast", {
-      messages: [
-        { role: "system", content: systemPrompt },
-        { role: "user", content: question },
-      ],
-      max_tokens: 512,
-    });
-
-    const answer = (llmResult as { response?: string }).response || "回答を生成できませんでした。";
+    const answer = (await generateAnswer(env, systemPrompt, question)) || "回答を生成できませんでした。";
     const sources = extractSources(contexts);
 
     return jsonResponse({ answer, sources }, 200, origin);

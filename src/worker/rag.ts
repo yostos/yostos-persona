@@ -23,6 +23,9 @@ export async function retrieveChunks(
     text: [question],
   });
 
+  if (!("data" in embeddingResult) || !embeddingResult.data?.[0]) {
+    throw new Error("Embedding result has no data");
+  }
   const queryVector = embeddingResult.data[0];
 
   // Search Vectorize
