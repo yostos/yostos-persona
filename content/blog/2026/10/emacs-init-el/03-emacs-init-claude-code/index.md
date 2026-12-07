@@ -4,6 +4,7 @@ description = """
 Claude Codeはターミナルで、LLMはブラウザで使うのが一般的です。Emacsなら、どちらもバッファの中で扱えます。claude-code.elとgptelの設定に加え、Claude Codeの編集を取りこぼさない自動再読み込みや、APIキーを1Passwordから取り出す仕組みを、私のinit.elをもとに紹介します。
 """
 date = 2026-10-14T04:37:31+09:00
+updated = 2026-11-30
 [taxonomies]
 tags = ["Tech", "Editor", "Generative AI"]
 [extra]
@@ -65,6 +66,14 @@ exec-path-from-shellは、Emacsの起動時にシェルを1回起動し、その
 
 ## Claude CodeをEmacsのバッファで動かす
 
+<!-- textlint-disable -->
+
+{% <admonition type="info" title="2026-11-30更新"> %}
+現在はclaude-code.elを使っていません。Claude Codeはagent-shellから使うように切り替えました。今の設定は、次の節「Claude Codeをagent-shellで動かす」で紹介しています。
+{% </admonition> %}
+
+<!-- textlint-enable -->
+
 Claude Codeは、ターミナルで動かすのが一般的です。ただ、エディタとターミナルを別々のウィンドウで開いていると、作業のたびに両者を行き来する手間がかかります。Claude Codeへ「このファイルの、この行」と伝えるには、ファイル名や行番号、エラーメッセージを自分で書き写さなければなりません。
 
 claude-code.elは、Claude CodeをEmacsのバッファの中で動かすパッケージです。Claude Codeの画面もEmacsのウィンドウの1つになるので、編集中のファイルと並べて表示でき、いつものキー操作で切り替えられます。編集中のファイル、選択範囲、カーソル位置のエラーは、キー1つでClaude Codeに送れます。ファイル名や行番号が要る操作ではclaude-code.elが付けて送るので、書き写す手間がありません。
@@ -102,6 +111,48 @@ Claude Codeは、応答を書き出している間も画面を細かく書き換
 (use-package ghostel
   :defer t)
 ```
+
+## Claude Codeをagent-shellで動かす(2026-11-30更新)
+
+2026年11月に、Claude Codeを使うためのパッケージを、claude-code.elからagent-shellに切り替えました。今使っているのはClaude Codeですが、将来OpenAIのCodexなどほかのエージェントへ乗り換えても、パッケージと操作をそのまま使えるようにしたかったからです。
+
+agent-shellは、AIエージェントをEmacsのバッファで使うためのパッケージです。claude-code.elのようにエージェントの画面を端末エミュレータに映すのではなく、ACP（Agent Client Protocol）というプロトコルでエージェントとやり取りし、応答をEmacsのバッファに書き出します。ACPに対応したエージェントなら、Claude CodeとCodexのどちらも、同じバッファと同じキーで扱えます。
+
+エージェントをACPにつなぐには、エージェントごとのアダプターを別に入れておきます。私はClaude Code用のclaude-agent-acpに加えて、Codex用のcodex-acpも入れ、Codexを起動するキーも割り当てています。これで、Codexにもいつでも切り替えられます。認証は、ターミナルで`claude`にログインしたときの情報をそのまま使います。
+
+キーは`C-c a`の下にまとめました。
+
+- `C-c a c`: Claude Codeを起動する
+- `C-c a x`: Codexを起動する
+- `C-c a a`: エージェントを選んで起動する
+- `C-c a s`: 選択範囲か、カーソル位置のエラーを送る
+- `C-c a t`: エージェントのウィンドウを表示する、または隠す
+- `C-c a m`: エージェントのバッファの中で、モデルを切り替える
+
+`C-c a s`の送り先は、今のプロジェクトで最後に使ったエージェントです。agent-shellは既定で今のウィンドウをエージェントのバッファに置き換えるので、右側に幅4割のウィンドウを開いて表示するように変えています。
+
+```emacs-lisp,name=init.el
+(use-package agent-shell
+  ;; キーは agent-shell に標準が無いので自分で決める
+  :bind (("C-c a c" . agent-shell-anthropic-start-claude-code) ; Claude Code を起動
+         ("C-c a x" . agent-shell-openai-start-codex)          ; Codex を起動
+         ("C-c a a" . agent-shell)            ; エージェントを選んで起動
+         ("C-c a s" . agent-shell-send-dwim)  ; 選択範囲かカーソル位置のエラーを送る
+         ("C-c a t" . agent-shell-toggle)     ; シェルの表示・非表示
+         ;; モデルを変える。agent-shell のバッファの中でだけ使える
+         ("C-c a m" . agent-shell-set-session-model))
+  :custom
+  ;; 既定は今のウィンドウを置き換える（1 枚なら画面いっぱいになる）ので、
+  ;; 右に幅 4 割のウィンドウを開いて出す。すでに表示中ならそのウィンドウを使う
+  (agent-shell-display-action
+   '((display-buffer-reuse-window display-buffer-in-direction)
+     (direction . right)
+     (window-width . 0.4))))
+```
+
+claude-code.elと比べたときの利点は、端末エミュレータを介さないことです。応答はふつうのEmacsのバッファの文字として書き出されるので、いつもの検索やコピーの操作がそのまま使えます。ファイルの変更はEmacsの差分表示のバッファで確かめられ、変更の許可もバッファの中のボタンで選べます。
+
+一方で、エージェントとのやり取りはすべてアダプターを経由します。claude-agent-acpは、ターミナルで動くClaude Codeの画面ではなく、AnthropicのClaude Agent SDKを使って動きます。そのため、ターミナルでClaude Codeを使うときと同じ機能がすべて揃うわけではありません。たとえば、agent-shellで使えるスラッシュコマンドは、エージェントがACPで知らせてきたものに限られます。画面の見た目も、ターミナルで使うClaude Codeとは違います。アダプターを別に入れて、更新し続ける手間も増えます。
 
 ## EmacsのバッファをClaude Codeの編集に追従させる
 
@@ -213,7 +264,7 @@ Emacsの最も大きなメリットは、LLMに活かせるコード以外のテ
 
 ## References
 
-確認日はいずれも2026年10月14日です。
+確認日は、agent-shellとclaude-agent-acpが2026年11月30日、それ以外が2026年10月14日です。
 
 <!-- textlint-disable -->
 
@@ -223,6 +274,8 @@ Emacsの最も大きなメリットは、LLMに活かせるコード以外のテ
 - [direnv](https://direnv.net/)
 - [claude-code.el](https://github.com/stevemolitor/claude-code.el)
 - [ghostel](https://github.com/dakra/ghostel)
+- [agent-shell](https://github.com/xenodium/agent-shell)
+- [claude-agent-acp](https://github.com/agentclientprotocol/claude-agent-acp)
 - [Ghostty](https://ghostty.org/)
 - [GNU Emacs Manual](https://www.gnu.org/software/emacs/manual/html_node/emacs/Auto-Revert.html). "Reverting a Buffer Automatically"
 - [gptel](https://github.com/karthink/gptel)
