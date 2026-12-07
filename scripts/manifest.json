@@ -231,8 +231,8 @@
       "chunk_count": 4
     },
     "kimetsu-no-yaiba": {
-      "hash": "a975e6f6b9a1fe3f7cb3b4564fd1d607",
-      "last_processed": "2026-11-01T22:39:11.205Z",
+      "hash": "c985dd10266a4f558a3f9ff00cf335c2",
+      "last_processed": "2026-12-07T01:21:58.561Z",
       "chunk_count": 1
     },
     "new-years-card": {
@@ -396,8 +396,8 @@
       "chunk_count": 1
     },
     "salmon-run": {
-      "hash": "d292d4b1c0c03714104d5b5e29ea9ec4",
-      "last_processed": "2026-11-01T22:39:12.928Z",
+      "hash": "23738247fefa0372b0489e4848ac8884",
+      "last_processed": "2026-12-07T01:21:56.558Z",
       "chunk_count": 1
     },
     "textlint-introduction": {
@@ -446,8 +446,8 @@
       "chunk_count": 1
     },
     "blender-mcp": {
-      "hash": "4a077ffeed1490fdfdcd4a3527c768e4",
-      "last_processed": "2026-10-14T01:02:52.544Z",
+      "hash": "7321360bbd75f2dc93abcc1150d373c0",
+      "last_processed": "2026-12-07T01:21:53.947Z",
       "chunk_count": 6
     },
     "company-info-api": {
@@ -871,8 +871,8 @@
       "chunk_count": 4
     },
     "takanaka": {
-      "hash": "e5f838292ebcc14862972cbe57d5e6ce",
-      "last_processed": "2026-11-01T22:39:14.609Z",
+      "hash": "cb3daa59c3d3e45734b67c2f773457b2",
+      "last_processed": "2026-12-07T01:22:15.689Z",
       "chunk_count": 1
     },
     "typepad-shutdown-end-of-blog-era": {
@@ -1081,8 +1081,8 @@
       "chunk_count": 2
     },
     "dji-remote-id-import": {
-      "hash": "89fafb1b3d45bbe6b08b82cb20527846",
-      "last_processed": "2026-10-14T01:05:38.427Z",
+      "hash": "96423e0dbea9868d6f6f7e23765faa10",
+      "last_processed": "2026-12-07T01:22:00.713Z",
       "chunk_count": 4
     },
     "genai-governance-checklist-release": {
@@ -1156,9 +1156,9 @@
       "chunk_count": 5
     },
     "claude-code-entry": {
-      "hash": "5870811da68655793ea235a253688891",
-      "last_processed": "2026-11-01T22:39:16.724Z",
-      "chunk_count": 8
+      "hash": "1f17871cf3ea1af4509ff532e82728e3",
+      "last_processed": "2026-12-07T01:23:10.317Z",
+      "chunk_count": 2
     },
     "claude-code-jrnl-context-handoff": {
       "hash": "204a01cfae5b231c5b10bc8ee3d02a09",
@@ -1466,13 +1466,13 @@
       "chunk_count": 1
     },
     "dji-avata2": {
-      "hash": "b443219215482c58cabab9c8827478c8",
-      "last_processed": "2026-10-14T01:07:49.070Z",
+      "hash": "acb921026bd2eb07b4126f77521e215a",
+      "last_processed": "2026-12-07T01:22:02.850Z",
       "chunk_count": 3
     },
     "dji-avata2-cinematic": {
-      "hash": "18ef5dfc147950ffef4828e1834d35a6",
-      "last_processed": "2026-10-14T01:07:51.462Z",
+      "hash": "c96e15dfaf87cbef51df5e692ec4926e",
+      "last_processed": "2026-12-07T01:22:06.967Z",
       "chunk_count": 12
     },
     "01-paradigm-shift": {
@@ -1506,8 +1506,8 @@
       "chunk_count": 1
     },
     "liftoff": {
-      "hash": "0b01b5fd3cb8456b94e32fbe37fb2092",
-      "last_processed": "2026-10-14T01:08:03.223Z",
+      "hash": "863b3ecd1aa1b00394d1d9e92cbc7604",
+      "last_processed": "2026-12-07T01:22:09.403Z",
       "chunk_count": 4
     },
     "missed-project-hail-mary": {
@@ -1621,8 +1621,8 @@
       "chunk_count": 8
     },
     "dragon-gate-waterfalls": {
-      "hash": "2be76036f5769264fc73d77afe176634",
-      "last_processed": "2026-10-14T01:08:27.109Z",
+      "hash": "60294a8078fd22187d9b7dad5fb12a32",
+      "last_processed": "2026-12-07T01:22:11.304Z",
       "chunk_count": 4
     },
     "gr-iv-monochrome": {
@@ -1651,8 +1651,8 @@
       "chunk_count": 3
     },
     "kujukuri": {
-      "hash": "d1700f34b7cc7e549b57602e4094ad32",
-      "last_processed": "2026-10-14T01:08:35.131Z",
+      "hash": "f1bb19e142b02c7d8638a6053cc6f956",
+      "last_processed": "2026-12-07T01:22:13.554Z",
       "chunk_count": 1
     },
     "nd-filter-calculator": {
@@ -1696,8 +1696,8 @@
       "chunk_count": 8
     },
     "shioura-beach": {
-      "hash": "9e3b54a12e1114ae7c3426960938c5d8",
-      "last_processed": "2026-10-14T01:09:07.373Z",
+      "hash": "f8dcf5a5fd4667a2837609b1bbbf33ce",
+      "last_processed": "2026-12-07T01:22:19.804Z",
       "chunk_count": 1
     },
     "delft": {
@@ -1711,8 +1711,8 @@
       "chunk_count": 7
     },
     "awamata-waterfall": {
-      "hash": "8491dbeeb1196c421e784a349590f36c",
-      "last_processed": "2026-10-14T01:08:46.796Z",
+      "hash": "3351940a6beb9967ed302c65b2dea0db",
+      "last_processed": "2026-12-07T01:22:17.820Z",
       "chunk_count": 4
     },
     "bark": {
@@ -1916,8 +1916,8 @@
       "chunk_count": 8
     },
     "spotify-to-qobuz": {
-      "hash": "7c618af56fb271c510d279a959c548e4",
-      "last_processed": "2026-10-14T01:10:02.526Z",
+      "hash": "65fa1dbe3bc99c663c32d66c0ea5c21d",
+      "last_processed": "2026-12-07T01:22:22.652Z",
       "chunk_count": 6
     },
     "war-memorial-address-2026": {
@@ -2036,13 +2036,13 @@
       "chunk_count": 9
     },
     "03-emacs-init-claude-code": {
-      "hash": "2ddf46d96d5117ba761cab1b1a0fd3f5",
-      "last_processed": "2026-10-14T01:10:30.193Z",
-      "chunk_count": 8
+      "hash": "0267956048dda5317ec1f0b1e1e34584",
+      "last_processed": "2026-12-07T01:22:25.097Z",
+      "chunk_count": 9
     },
     "migrate-to-emacs": {
-      "hash": "b1715108cc8da36a40605a4e681588f2",
-      "last_processed": "2026-10-14T01:10:31.635Z",
+      "hash": "55c0fc6a65a3842820fda5ea2bb4f1b2",
+      "last_processed": "2026-12-07T01:22:27.623Z",
       "chunk_count": 10
     },
     "openai-textgrain-watermark": {
@@ -2116,8 +2116,8 @@
       "chunk_count": 8
     },
     "rainbow-goblins": {
-      "hash": "1dfdb10845bdc5b46bd462b44373b3b1",
-      "last_processed": "2026-11-01T22:39:33.863Z",
+      "hash": "e9a2a944a269f1fe74b6aac0e9005407",
+      "last_processed": "2026-12-07T01:22:29.812Z",
       "chunk_count": 3
     },
     "rising-arch": {
@@ -2131,14 +2131,124 @@
       "chunk_count": 3
     },
     "vivant-23": {
-      "hash": "8859cd500b6806e1ef0e8360fdd9822b",
-      "last_processed": "2026-11-01T22:39:36.974Z",
+      "hash": "0e76c7ad0772c37bdf4c8c365dd51d47",
+      "last_processed": "2026-12-07T01:23:00.667Z",
       "chunk_count": 6
     },
     "emacs-init-el": {
       "hash": "197ea079579997fe5b39b31d493a12ef",
       "last_processed": "2026-11-01T22:39:38.206Z",
       "chunk_count": 2
+    },
+    "bluesky-trends-digest": {
+      "hash": "8aa5825edb166ae926e37d981a9b8179",
+      "last_processed": "2026-12-07T01:22:31.061Z",
+      "chunk_count": 4
+    },
+    "dips2-outage": {
+      "hash": "576cb4a42559a155c3ccd282b9027cfb",
+      "last_processed": "2026-12-07T01:22:32.939Z",
+      "chunk_count": 7
+    },
+    "gmo-press-conf": {
+      "hash": "fd7cecb3db588ce14577f1adbfd3aeb3",
+      "last_processed": "2026-12-07T01:22:35.515Z",
+      "chunk_count": 6
+    },
+    "godzilla-0-0": {
+      "hash": "73b49bf4359d4204dc766e30bb20add4",
+      "last_processed": "2026-12-07T01:22:36.815Z",
+      "chunk_count": 3
+    },
+    "hackers-terminal": {
+      "hash": "86d54724f3b69bcb0cc6adb81989d499",
+      "last_processed": "2026-12-07T01:22:39.195Z",
+      "chunk_count": 7
+    },
+    "izumo": {
+      "hash": "a96d883c8be369969a555d4d826870ef",
+      "last_processed": "2026-12-07T01:22:40.498Z",
+      "chunk_count": 7
+    },
+    "jensen-huang-out": {
+      "hash": "6c14de59bf57624ee202fe0ebd99b491",
+      "last_processed": "2026-12-07T01:22:41.867Z",
+      "chunk_count": 6
+    },
+    "jensen-huang-return": {
+      "hash": "2a30c16710c6d069cebb9dabf1d1b052",
+      "last_processed": "2026-12-07T01:22:43.557Z",
+      "chunk_count": 5
+    },
+    "kashmir": {
+      "hash": "3dc0f4d2ea1b726618894c443a496b6c",
+      "last_processed": "2026-12-07T01:22:44.715Z",
+      "chunk_count": 1
+    },
+    "logic-pro-13": {
+      "hash": "e6d27e73d780689e9f781cceb2f55a37",
+      "last_processed": "2026-12-07T01:22:46.050Z",
+      "chunk_count": 9
+    },
+    "metasequoia": {
+      "hash": "e6ea113b7d4ba3c9a138701c2a61567b",
+      "last_processed": "2026-12-07T01:22:47.373Z",
+      "chunk_count": 2
+    },
+    "nginx-php-patch-night": {
+      "hash": "c4471bc99b0e5f8f4249d0a42d92128b",
+      "last_processed": "2026-12-07T01:22:48.617Z",
+      "chunk_count": 6
+    },
+    "overdrive-pedal-analysis": {
+      "hash": "5e514d300f44a95118f826f41b935ee1",
+      "last_processed": "2026-12-07T01:22:52.491Z",
+      "chunk_count": 12
+    },
+    "raspberry-pi": {
+      "hash": "2a9e8d554e2b22f328b2aebad0975e72",
+      "last_processed": "2026-12-07T01:22:54.581Z",
+      "chunk_count": 9
+    },
+    "soupi": {
+      "hash": "c1f6ab51c3df8ca84cfd03298b070893",
+      "last_processed": "2026-12-07T01:22:55.997Z",
+      "chunk_count": 5
+    },
+    "subaru-wrx-s4": {
+      "hash": "147b3e2e0385abb4b030bc2acab80d7c",
+      "last_processed": "2026-12-07T01:22:57.163Z",
+      "chunk_count": 7
+    },
+    "tokyo-bay-kannon": {
+      "hash": "0915caf3af9340460a500b6501ece2eb",
+      "last_processed": "2026-12-07T01:22:58.414Z",
+      "chunk_count": 3
+    },
+    "yamaha-gl1": {
+      "hash": "75470557bf1b409c2448444925c0fe1d",
+      "last_processed": "2026-12-07T01:23:01.760Z",
+      "chunk_count": 4
+    },
+    "1password-incident": {
+      "hash": "3eefafb32b6938cff30874d3d827a87c",
+      "last_processed": "2026-12-07T01:23:03.272Z",
+      "chunk_count": 6
+    },
+    "claude-code-drone-video": {
+      "hash": "90939a1983872a0e95353f09fa421b4b",
+      "last_processed": "2026-12-07T01:23:04.772Z",
+      "chunk_count": 7
+    },
+    "emacs-pi": {
+      "hash": "ee92aa2ae2136103b43a1f781467b5cd",
+      "last_processed": "2026-12-07T01:23:06.666Z",
+      "chunk_count": 5
+    },
+    "pcloud-pass-incident": {
+      "hash": "f9b03d7f530265346af530fd6208b735",
+      "last_processed": "2026-12-07T01:23:08.236Z",
+      "chunk_count": 8
     }
   }
 }
